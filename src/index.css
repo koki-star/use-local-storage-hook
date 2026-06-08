@@ -1,0 +1,51 @@
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #172033;
+  background:
+    radial-gradient(circle at top left, #f8d7a1 0%, transparent 30%),
+    linear-gradient(180deg, #f6efe3 0%, #e7eefb 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+body.dark {
+  background:
+    radial-gradient(circle at top left, #1f3759 0%, transparent 34%),
+    linear-gradient(180deg, #09101c 0%, #101b30 100%);
+}
+
+button,
+input,
+textarea,
+h1,
+h2,
+h3,
+p,
+span,
+strong,
+label {
+  font: inherit;
+}
+
+button,
+input,
+textarea {
+  color: inherit;
+}

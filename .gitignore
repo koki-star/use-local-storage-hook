@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.pid.lock
+
+# Local config
+*.local
+.env
+.env.*
+.envrc
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# Cache files
+.cache/
+.eslintcache
+.parcel-cache/
+*.tsbuildinfo
+.npm/
+
+# Package manager files
+.yarn-integrity
+.pnp.*
+
+# Security-sensitive files
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+credentials.json
+service-account*.json
